@@ -1,0 +1,76 @@
+<component name="libraryTable">
+  <library name="Generated files" type="javaScript">
+    <properties>
+      <sourceFilesUrls>
+        <item url="file://$PROJECT_DIR$/local/templates/mystore/js/myscripts.min.js" />
+      </sourceFilesUrls>
+    </properties>
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.item/card/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.item/card/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.products.viewed/view_history_small/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.products.viewed/view_history_small/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.products.viewed/view_history_small/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.section/section/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.section/section/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.smart.filter/.default/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog.smart.filter/.default/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.list/.default/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.list/.default/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.list/.default/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.result/.default/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.result/.default/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/catalog.compare.result/.default/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/forum.topic.reviews/.default/script_deferred.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/forum.topic.reviews/.default/script_deferred.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/iblock.vote/stars/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/iblock.vote/stars/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/catalog/catalog/bitrix/iblock.vote/stars/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/main.profile/flat/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/main.profile/flat/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/menu/top_header_aside_menu/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/menu/top_header_aside_menu/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/menu/top_header_catalog/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/news/news/bitrix/forum.topic.reviews/.default/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/news/news/bitrix/forum.topic.reviews/.default/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/news/news/bitrix/forum.topic.reviews/.default/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket.line/top_header_basker/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket.line/top_header_basker/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/action-pool.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/action-pool.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/action-pool.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/component.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/component.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/component.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/filter.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/filter.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/filter.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/mustache.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.basket.basket/cart/js/mustache.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/order_ajax.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/order_ajax.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/order_ajax.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/google_maps.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/google_maps.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/google_maps.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/yandex_maps.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/yandex_maps.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.order.ajax/order/scripts/yandex_maps.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.personal.order.list/orders_list/script.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.personal.order.list/orders_list/script.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/components/bitrix/sale.personal.order.list/orders_list/script.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/fancy/jquery.fancybox.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/fancy/jquery.fancybox.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/myscripts.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/myscripts.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/myscripts.min.min.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/slick_slider/slick.min.js" />
+      <root url="file://$PROJECT_DIR$/local/templates/mystore/js/slick_slider/slick.min.min.js" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

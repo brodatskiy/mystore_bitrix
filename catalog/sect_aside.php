@@ -1,0 +1,1 @@
+<?$APPLICATION->ShowViewContent('aside_smart_filter');?>

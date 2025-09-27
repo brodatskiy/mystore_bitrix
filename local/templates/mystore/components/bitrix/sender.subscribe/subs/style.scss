@@ -1,0 +1,50 @@
+.subscribe_footer {
+  &_title {
+    color: #C9C9C9;
+    padding-left: 20px;
+  }
+
+  &_form {
+    margin: 10px 0px 10px 0px;
+    display: flex;
+    border-radius: 35px;
+    overflow: hidden;
+    height: 35px;
+    background: var(--c2);
+    justify-content: space-between;
+
+    input {
+      height: 34px;
+      background: none;
+      border: none;
+      padding: 0px 20px;
+      color: #cccccc;
+      width: calc(100% - 171px);
+    }
+
+    button {
+      width: 170px;
+      display: flex;
+      padding: 0;
+      height: 35px;
+      border: none;
+      background: var(--c3);
+      color: #ffffff;
+      align-items: center;
+      justify-content: center;
+
+      svg {
+        width: 18px;
+        height: 13px;
+        margin-right: 5px;
+      }
+    }
+  }
+
+  &_confirm {
+    font-size: 12px;
+    line-height: 15px;
+    color: #999;
+    padding-left: 20px;
+  }
+}

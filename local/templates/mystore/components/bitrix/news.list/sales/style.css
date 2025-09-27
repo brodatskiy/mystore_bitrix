@@ -1,0 +1,30 @@
+.sales_line_item {
+  display: block;
+  background: #fff;
+  border-radius: var(--radius1);
+  color: var(--c1);
+  text-decoration: none;
+  padding: 10px;
+  margin-top: 30px;
+}
+.sales_line_item_pict {
+  display: block;
+  border-radius: var(--radius1);
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+.sales_line_item h3 {
+  font-size: 16px;
+  margin: 0;
+  padding: 10px 0px;
+}
+.sales_line_item p {
+  color: #777;
+  font-size: 13px;
+  padding: 0px 0px;
+  margin: 0;
+  line-height: 18px;
+}
+
+/*# sourceMappingURL=style.css.map */

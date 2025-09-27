@@ -1,0 +1,26 @@
+.footer_menu {
+  float: left;
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-right: 40px;
+    li {
+      a {
+        color: #ccc;
+        transition: var(--animation1);
+        text-decoration: none;
+        display: block;
+        padding-bottom: 7px;
+        &:hover {
+          color: #ffffff;
+        }
+      }
+    }
+  }
+  &:last-child {
+    ul {
+      margin-right: 0;
+    }
+  }
+}
